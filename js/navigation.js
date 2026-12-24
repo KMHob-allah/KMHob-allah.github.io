@@ -46,9 +46,15 @@ navbarLinks.querySelectorAll('.navbar__link').forEach((link) => {
 
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') {
-    navbarLinks.classList.remove('is-open');
-    menuToggle.setAttribute('aria-expanded', 'false');
-    menuToggle.setAttribute('aria-label', 'Open navigation menu');
+    const isMenuOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+
+    if (isMenuOpen) {
+      navbarLinks.classList.remove('is-open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Open navigation menu');
+
+      menuToggle.focus();
+    }
   }
 });
 
