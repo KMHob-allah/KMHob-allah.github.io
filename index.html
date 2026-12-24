@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO -->
+    <title>Khaled Mohamed Hob-allah | Full-Stack Web Developer</title>
+
+    <meta
+      name="description"
+      content="Khaled Mohamed Hob-allah — Full-Stack Web Developer focused on C#, ASP.NET Core, and modern web technologies."
+    />
+    <meta name="author" content="Khaled Mohamed Hob-allah" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Theme -->
+    <meta name="theme-color" content="#080A0F" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Khaled Mohamed Hob-allah | Full-Stack Web Developer" />
+    <meta
+      property="og:description"
+      content="Explore my portfolio, projects, technical skills, and experience in full-stack web development."
+    />
+    <meta property="og:url" content="https://kmhob-allah.github.io/" />
+    <meta
+      property="og:image"
+      content="https://kmhob-allah.github.io/assets/images/profile/og-image.png"
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Khaled Mohamed Hob-allah | Full-Stack Web Developer" />
+    <meta
+      name="twitter:description"
+      content="Explore my portfolio, projects, and technical skills in full-stack web development."
+    />
+    <meta
+      name="twitter:image"
+      content="https://kmhob-allah.github.io/assets/images/profile/og-image.png"
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/profile/favicon.png" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <header class="site-header" id="site-header">
+      <nav class="navbar container" aria-label="Main Navigation">
+        <!-- Brand -->
+        <a href="#home" class="navbar__brand" aria-label="Khaled - Home">
+          <span class="navbar__brand-name">Khaled</span>
+          <span class="navbar__brand-dot">.</span>
+        </a>
+
+        <!-- Navigation Links -->
+        <ul class="navbar__links" id="navbar-links">
+          <li>
+            <a href="#home" class="navbar__link active" aria-current="page" data-i18n="nav.home">
+              Home
+            </a>
+          </li>
+          <li><a href="#about" class="navbar__link" data-i18n="nav.about">About</a></li>
+          <li><a href="#skills" class="navbar__link" data-i18n="nav.skills">Skills</a></li>
+          <li><a href="#services" class="navbar__link" data-i18n="nav.services">Services</a></li>
+          <li><a href="#projects" class="navbar__link" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#education" class="navbar__link" data-i18n="nav.education">Education</a></li>
+          <li><a href="#contact" class="navbar__link" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+
+        <!-- Navigation Actions -->
+        <div class="navbar__actions">
+          <button class="navbar__language" type="button" aria-label="Switch to Arabic">AR</button>
+
+          <button class="navbar__theme" type="button" aria-label="Switch to light theme">
+            Light
+          </button>
+
+          <button
+            class="navbar__toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="navbar-links"
+          >
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section class="hero" id="home">
+        <div class="hero__container container">
+          <!-- Hero Content -->
+          <div class="hero__content">
+            <p class="hero__eyebrow">
+              <span class="hero__eyebrow-line"></span>
+              <span data-i18n="hero.eyebrow">FULL-STACK WEB DEVELOPER</span>
+            </p>
+
+            <h1 class="hero__title">
+              <span data-i18n="hero.greeting">Hi, I'm</span>
+              <span class="hero__name" data-i18n="hero.name">Khaled Mohamed Hob-allah</span>
+              <span class="hero__title-role">
+                <span data-i18n="hero.rolePrefix">I Build</span>
+                <span data-i18n="hero.roleHighlight">Web Applications.</span>
+              </span>
+            </h1>
+
+            <p class="hero__description" data-i18n="hero.description">
+              Building modern web applications with a focus on clean architecture, maintainable
+              code, and practical solutions. I focus on backend development using C# and ASP.NET
+              Core, alongside modern frontend technologies to build complete web applications.
+            </p>
+
+            <!-- Hero Actions -->
+            <div class="hero__actions">
+              <a href="#projects" class="hero__button hero__button--primary">
+                <span data-i18n="hero.projectsButton">Explore My Projects</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+
+              <a
+                href="#contact"
+                class="hero__button hero__button--secondary"
+                data-i18n="hero.contactButton"
+              >
+                Get In Touch
+              </a>
+            </div>
+
+            <!-- Social Links -->
+            <div class="hero__socials">
+              <span class="hero__socials-label" data-i18n="hero.socialLabel">Find me on</span>
+
+              <a
+                href="https://github.com/KMHob-allah"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub Profile"
+              >
+                GitHub
+              </a>
+
+              <span class="hero__socials-divider"></span>
+
+              <a
+                href="https://linkedin.com/in/khaled-mohamed-hob-allah"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn Profile"
+              >
+                LinkedIn
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Visual -->
+          <div class="hero__visual">
+            <div class="hero__visual-glow"></div>
+
+            <div class="hero__image-wrapper">
+              <div class="hero__image-placeholder">
+                <span class="hero__image-initials">KH</span>
+                <span class="hero__image-label">YOUR PHOTO HERE</span>
+              </div>
+            </div>
+
+            <!-- Decorative Elements -->
+            <div class="hero__floating-card hero__floating-card--top">
+              <span class="hero__floating-icon">&lt;/&gt;</span>
+              <span>Clean Code</span>
+            </div>
+
+            <div class="hero__floating-card hero__floating-card--bottom">
+              <span class="hero__floating-dot"></span>
+              <span>Building Solutions</span>
+            </div>
+
+            <div class="hero__decoration hero__decoration--one"></div>
+            <div class="hero__decoration hero__decoration--two"></div>
+          </div>
+        </div>
+
+        <!-- Background Decorations -->
+        <div class="hero__background-grid" aria-hidden="true"></div>
+        <div class="hero__background-glow" aria-hidden="true"></div>
+      </section>
+      <!-- End Hero Section -->
+
+      <!-- About Section -->
+      <section class="about section" id="about">
+        <div class="about__container container">
+          <!-- Section Heading -->
+          <div class="about__heading" data-reveal>
+            <p class="about__eyebrow">
+              <span class="about__eyebrow-line"></span>
+              <span data-i18n="about.eyebrow">GET TO KNOW ME</span>
+            </p>
+
+            <h2 class="about__title">
+              <span data-i18n="about.titlePrefix">About</span>
+              <span data-i18n="about.titleHighlight">Me</span>
+            </h2>
+          </div>
+
+          <!-- Editorial Split Layout -->
+          <div class="about__content">
+            <!-- Text Content -->
+            <div class="about__text" data-reveal>
+              <h3 class="about__subtitle">
+                <span data-i18n="about.subtitlePrefix">Turning Ideas Into</span>
+                <span data-i18n="about.subtitleHighlight">Practical Solutions.</span>
+              </h3>
+
+              <p class="about__description" data-i18n="about.paragraph1">
+                I'm a Full-Stack Web Developer passionate about building modern, scalable, and
+                maintainable web applications.
+              </p>
+
+              <p class="about__description" data-i18n="about.paragraph2">
+                I focus on developing backend solutions using C# and ASP.NET Core, while leveraging
+                frontend technologies to create complete and user-friendly web experiences.
+              </p>
+
+              <p class="about__description" data-i18n="about.paragraph3">
+                I'm continuously improving my engineering skills through practical projects,
+                exploring software architecture, and learning modern development practices.
+              </p>
+            </div>
+
+            <!-- Visual Content -->
+            <div class="about__visual" data-reveal>
+              <div class="about__visual-glow"></div>
+
+              <div class="about__focus-card">
+                <div class="about__focus-header">
+                  <span class="about__focus-indicator"></span>
+                  <span data-i18n="about.approachLabel">MY DEVELOPMENT APPROACH</span>
+                </div>
+
+                <div class="about__focus-main">
+                  <span class="about__focus-icon">&lt;/&gt;</span>
+
+                  <h3 data-i18n="about.approachTitle">Full-Stack Development</h3>
+
+                  <p data-i18n="about.approachDescription">
+                    Building complete web applications by connecting modern user interfaces with
+                    reliable backend services and databases.
+                  </p>
+                </div>
+
+                <div class="about__focus-divider"></div>
+
+                <div class="about__stack">
+                  <div class="about__stack-group">
+                    <span class="about__stack-label" data-i18n="common.frontend">FRONTEND</span>
+                    <div class="about__focus-technologies">
+                      <span>HTML5</span>
+                      <span>CSS3</span>
+                      <span>JavaScript</span>
+                    </div>
+                  </div>
+
+                  <div class="about__stack-group">
+                    <span class="about__stack-label" data-i18n="common.backend">BACKEND</span>
+                    <div class="about__focus-technologies">
+                      <span>C#</span>
+                      <span>ASP.NET Core</span>
+                    </div>
+                  </div>
+
+                  <div class="about__stack-group">
+                    <span class="about__stack-label" data-i18n="common.database">DATABASE</span>
+                    <div class="about__focus-technologies">
+                      <span>SQL Server</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="about__visual-orbit about__visual-orbit--one"></div>
+              <div class="about__visual-orbit about__visual-orbit--two"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End About Section -->
+
+      <!-- Technical Skills Section -->
+      <section class="skills section" id="skills">
+        <div class="skills__container container">
+          <!-- Section Heading -->
+          <div class="skills__heading" data-reveal>
+            <p class="skills__eyebrow">
+              <span class="skills__eyebrow-line"></span>
+              <span data-i18n="skills.eyebrow">MY TECHNICAL BACKGROUND</span>
+            </p>
+
+            <h2 class="skills__title">
+              <span data-i18n="skills.titlePrefix">Technical</span>
+              <span data-i18n="skills.titleHighlight">Skills</span>
+            </h2>
+
+            <p class="skills__intro" data-i18n="skills.intro">
+              Technologies and engineering concepts I use to build complete, structured, and
+              maintainable applications.
+            </p>
+          </div>
+
+          <!-- Skills Grid -->
+          <div class="skills__grid">
+            <!-- Programming Languages -->
+            <article class="skills__card" data-reveal>
+              <div class="skills__card-header">
+                <span class="skills__card-icon" aria-hidden="true">&lt;/&gt;</span>
+                <h3 data-i18n="skills.programming">Programming Languages</h3>
+              </div>
+
+              <ul class="skills__list">
+                <li>C#</li>
+                <li>JavaScript</li>
+                <li>T-SQL</li>
+              </ul>
+            </article>
+
+            <!-- Backend Development -->
+            <article class="skills__card" data-reveal>
+              <div class="skills__card-header">
+                <span class="skills__card-icon" aria-hidden="true">{ }</span>
+                <h3 data-i18n="skills.backend">Backend Development</h3>
+              </div>
+
+              <ul class="skills__list">
+                <li>.NET</li>
+                <li>ASP.NET Core</li>
+                <li>ADO.NET</li>
+                <li>Entity Framework Core</li>
+              </ul>
+            </article>
+
+            <!-- Frontend Development -->
+            <article class="skills__card" data-reveal>
+              <div class="skills__card-header">
+                <span class="skills__card-icon" aria-hidden="true">◈</span>
+                <h3 data-i18n="skills.frontend">Frontend Development</h3>
+              </div>
+
+              <ul class="skills__list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>
+                  Windows Forms
+                  <span class="skills__item-note" data-i18n="common.desktopUI">Desktop UI</span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- Databases -->
+            <article class="skills__card" data-reveal>
+              <div class="skills__card-header">
+                <span class="skills__card-icon" aria-hidden="true">▤</span>
+                <h3 data-i18n="skills.databases">Databases</h3>
+              </div>
+
+              <ul class="skills__list">
+                <li>Microsoft SQL Server</li>
+                <li>Database Design</li>
+                <li>Relational Database Concepts</li>
+              </ul>
+            </article>
+
+            <!-- Software Engineering -->
+            <article class="skills__card" data-reveal>
+              <div class="skills__card-header">
+                <span class="skills__card-icon" aria-hidden="true">⌘</span>
+                <h3 data-i18n="skills.engineering">Software Engineering</h3>
+              </div>
+
+              <ul class="skills__list">
+                <li>Object-Oriented Programming</li>
+                <li>SOLID Principles</li>
+                <li>Layered Architecture</li>
+                <li>Clean Code</li>
+                <li>Data Integrity &amp; Validation</li>
+              </ul>
+            </article>
+
+            <!-- Development Tools -->
+            <article class="skills__card" data-reveal>
+              <div class="skills__card-header">
+                <span class="skills__card-icon" aria-hidden="true">⚙</span>
+                <h3 data-i18n="skills.tools">Development Tools</h3>
+              </div>
+
+              <ul class="skills__list">
+                <li>Visual Studio</li>
+                <li>Visual Studio Code</li>
+                <li>SQL Server Management Studio</li>
+                <li>Git</li>
+                <li>GitHub</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- End Technical Skills Section -->
+
+      <!-- Services Section -->
+      <section class="services section" id="services">
+        <div class="services__container container">
+          <!-- Section Heading -->
+          <div class="services__heading" data-reveal>
+            <p class="services__eyebrow">
+              <span class="services__eyebrow-line"></span>
+              <span data-i18n="services.eyebrow">WHAT I CAN DO</span>
+            </p>
+
+            <h2 class="services__title">
+              <span data-i18n="services.titlePrefix">My</span>
+              <span data-i18n="services.titleHighlight">Services</span>
+            </h2>
+
+            <p class="services__intro" data-i18n="services.intro">
+              Building complete software solutions that combine thoughtful user experiences,
+              structured development, and reliable data management.
+            </p>
+          </div>
+
+          <!-- Services Grid -->
+          <div class="services__grid">
+            <!-- Web Applications -->
+            <article class="services__card services__card--featured" data-reveal>
+              <div class="services__card-top">
+                <span class="services__number">01</span>
+                <div class="services__icon" aria-hidden="true">&lt;/&gt;</div>
+              </div>
+
+              <div class="services__card-content">
+                <h3 data-i18n="services.webTitle">Full-Stack Web Applications</h3>
+
+                <p data-i18n="services.webDescription">
+                  Designing and developing complete web applications, integrating responsive user
+                  interfaces, backend services, and relational databases to deliver functional and
+                  maintainable solutions.
+                </p>
+              </div>
+
+              <div class="services__card-footer">
+                <span data-i18n="common.frontend">Frontend</span>
+                <span data-i18n="common.backend">Backend</span>
+                <span data-i18n="common.databases">Databases</span>
+              </div>
+
+              <div class="services__card-decoration" aria-hidden="true">01</div>
+            </article>
+
+            <!-- Desktop Applications -->
+            <article class="services__card" data-reveal>
+              <div class="services__card-top">
+                <span class="services__number">02</span>
+                <div class="services__icon" aria-hidden="true">▣</div>
+              </div>
+
+              <div class="services__card-content">
+                <h3 data-i18n="services.desktopTitle">Full-Stack Desktop Applications</h3>
+
+                <p data-i18n="services.desktopDescription">
+                  Building complete desktop applications with user-friendly interfaces, structured
+                  business logic, and reliable database integration to support real-world business
+                  operations.
+                </p>
+              </div>
+
+              <div class="services__card-footer">
+                <span data-i18n="common.desktopUI">Desktop UI</span>
+                <span data-i18n="common.businessLogic">Business Logic</span>
+                <span>Databases</span>
+              </div>
+
+              <div class="services__card-decoration" aria-hidden="true">02</div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- End Services Section -->
+
+      <!-- Projects Section -->
+      <section class="projects section" id="projects">
+        <div class="projects__container container">
+          <!-- Section Heading -->
+          <div class="projects__heading" data-reveal>
+            <p class="projects__eyebrow">
+              <span class="projects__eyebrow-line"></span>
+              <span data-i18n="projects.eyebrow">MY RECENT WORK</span>
+            </p>
+
+            <h2 class="projects__title">
+              <span data-i18n="projects.titlePrefix">Featured</span>
+              <span data-i18n="projects.titleHighlight">Projects</span>
+            </h2>
+
+            <p class="projects__intro" data-i18n="projects.intro">
+              A selection of practical projects that reflect my development skills and engineering
+              approach.
+            </p>
+          </div>
+
+          <!-- Featured Project -->
+          <article class="project-card" data-reveal>
+            <!-- Project Visual -->
+            <div class="project-card__visual">
+              <div class="project-card__image-placeholder">
+                <span class="project-card__placeholder-icon" aria-hidden="true"> ▣ </span>
+                <span data-i18n="projects.screenshots">PROJECT SCREENSHOTS</span>
+                <small>Gym Management System</small>
+              </div>
+
+              <span class="project-card__type" data-i18n="projects.type">
+                Desktop Application
+              </span>
+            </div>
+
+            <!-- Project Details -->
+            <div class="project-card__content">
+              <p class="project-card__eyebrow" data-i18n="projects.featured">FEATURED PROJECT</p>
+
+              <h3>Gym Management System</h3>
+
+              <p class="project-card__description" data-i18n="projects.description">
+                A desktop application designed to manage gym operations, including member
+                registration, membership management, payments, and attendance tracking. Built using
+                a three-layer architecture (UI, BLL, DAL), with role-based access control and
+                business rules to maintain data integrity and ensure reliable operations.
+              </p>
+
+              <!-- Project Features -->
+              <div class="project-card__features">
+                <span data-i18n="projects.memberManagement">Member Management</span>
+                <span data-i18n="projects.membershipManagement">Membership Management</span>
+                <span data-i18n="projects.payments">Payments</span>
+                <span data-i18n="projects.attendance">Attendance Tracking</span>
+                <span data-i18n="projects.rbac">Role-Based Access Control</span>
+                <span data-i18n="projects.dataIntegrity">Data Integrity</span>
+              </div>
+
+              <!-- Technologies -->
+              <div class="project-card__technologies">
+                <p data-i18n="projects.technologies">TECHNOLOGIES USED</p>
+
+                <div class="project-card__tech-list">
+                  <span>C#</span>
+                  <span>Windows Forms</span>
+                  <span>.NET Framework 4.8</span>
+                  <span>ADO.NET</span>
+                  <span>SQL Server</span>
+                </div>
+              </div>
+
+              <!-- Project Link -->
+              <a
+                href="https://github.com/KMHob-allah/GymManagementSystem"
+                class="project-card__link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View Gym Management System on GitHub"
+              >
+                <span data-i18n="projects.githubLink">View Project on GitHub</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- End Projects Section -->
+
+      <!-- Education Section -->
+      <section class="education section" id="education">
+        <div class="education__container container">
+          <!-- Section Heading -->
+          <div class="education__heading" data-reveal>
+            <p class="education__eyebrow">
+              <span class="education__eyebrow-line"></span>
+              <span data-i18n="education.eyebrow">MY ACADEMIC BACKGROUND</span>
+            </p>
+
+            <h2 class="education__title">
+              <span data-i18n="education.title">Education</span>
+            </h2>
+
+            <p class="education__intro" data-i18n="education.intro">
+              My academic journey and educational background.
+            </p>
+          </div>
+
+          <!-- Education Card -->
+          <div class="education__timeline">
+            <article class="education__card" data-reveal>
+              <div class="education__indicator" aria-hidden="true">
+                <span></span>
+              </div>
+
+              <div class="education__card-content">
+                <div class="education__card-top">
+                  <span class="education__status" data-i18n="education.status">
+                    Currently Studying
+                  </span>
+
+                  <span class="education__period" data-i18n="education.period">
+                    Expected Graduation: 2029
+                  </span>
+                </div>
+
+                <div class="education__main">
+                  <div class="education__icon" aria-hidden="true">◈</div>
+
+                  <div class="education__details">
+                    <h3 data-i18n="education.faculty">Faculty of Artificial Intelligence</h3>
+
+                    <p class="education__university" data-i18n="education.university">
+                      Kafrelsheikh University
+                    </p>
+
+                    <p class="education__description" data-i18n="education.description">
+                      Pursuing an academic degree in Artificial Intelligence, building a foundation
+                      in computing and software-related disciplines.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- End Education Section -->
+
+      <!-- Contact Section -->
+      <section class="contact section" id="contact">
+        <div class="contact__container container">
+          <!-- Section Heading -->
+          <div class="contact__heading" data-reveal>
+            <p class="contact__eyebrow">
+              <span class="contact__eyebrow-line"></span>
+              <span data-i18n="contact.eyebrow">GET IN TOUCH</span>
+            </p>
+
+            <h2 class="contact__title">
+              <span data-i18n="contact.titlePrefix">Let's Work</span>
+              <span data-i18n="contact.titleHighlight">Together</span>
+            </h2>
+
+            <p class="contact__intro" data-i18n="contact.intro">
+              Have a project in mind or an opportunity to discuss? Feel free to reach out. I'm
+              always open to discussing software development projects, professional opportunities,
+              and meaningful collaborations.
+            </p>
+          </div>
+
+          <!-- Contact Content -->
+          <div class="contact__content">
+            <!-- Contact Message -->
+            <div class="contact__message" data-reveal>
+              <span class="contact__message-icon" aria-hidden="true"> ✉ </span>
+
+              <h3 data-i18n="contact.messageTitle">Let's start a conversation.</h3>
+
+              <p data-i18n="contact.messageDescription">
+                Whether you have a question, a project idea, or a professional opportunity, I'd be
+                happy to hear from you.
+              </p>
+            </div>
+
+            <!-- Contact Methods -->
+            <div class="contact__methods">
+              <!-- Email -->
+              <a
+                href="mailto:km.hoballah@gmail.com"
+                class="contact__item"
+                data-reveal
+                aria-label="Send an email"
+              >
+                <span class="contact__item-icon" aria-hidden="true">@</span>
+
+                <span class="contact__item-details">
+                  <span class="contact__item-label" data-i18n="contact.email">Email</span>
+                  <span class="contact__item-value">km.hoballah@gmail.com</span>
+                </span>
+
+                <span class="contact__item-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <!-- Phone -->
+              <a href="tel:+201070410173" class="contact__item" data-reveal aria-label="Call me">
+                <span class="contact__item-icon" aria-hidden="true">☎</span>
+
+                <span class="contact__item-details">
+                  <span class="contact__item-label" data-i18n="contact.phone">Phone</span>
+                  <span class="contact__item-value">+20 107 041 0173</span>
+                </span>
+
+                <span class="contact__item-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <!-- WhatsApp -->
+              <a
+                href="https://wa.me/201070410173"
+                class="contact__item"
+                data-reveal
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Contact me on WhatsApp"
+              >
+                <span class="contact__item-icon" aria-hidden="true">◉</span>
+
+                <span class="contact__item-details">
+                  <span class="contact__item-label" data-i18n="contact.whatsapp">WhatsApp</span>
+                  <span class="contact__item-value" data-i18n="contact.whatsappValue">
+                    Message me directly
+                  </span>
+                </span>
+
+                <span class="contact__item-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <!-- LinkedIn -->
+              <a
+                href="https://linkedin.com/in/khaled-mohamed-hob-allah"
+                class="contact__item"
+                data-reveal
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit my LinkedIn profile"
+              >
+                <span class="contact__item-icon" aria-hidden="true">in</span>
+
+                <span class="contact__item-details">
+                  <span class="contact__item-label">LinkedIn</span>
+                  <span class="contact__item-value" data-i18n="contact.linkedinValue">
+                    Professional Profile
+                  </span>
+                </span>
+
+                <span class="contact__item-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <!-- GitHub -->
+              <a
+                href="https://github.com/KMHob-allah"
+                class="contact__item"
+                data-reveal
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit my GitHub profile"
+              >
+                <span class="contact__item-icon" aria-hidden="true">GH</span>
+
+                <span class="contact__item-details">
+                  <span class="contact__item-label">GitHub</span>
+                  <span class="contact__item-value" data-i18n="contact.githubValue">
+                    Explore my repositories
+                  </span>
+                </span>
+
+                <span class="contact__item-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End Contact Section -->
+    </main>
+
+    <footer class="site-footer" id="site-footer">
+      <div class="site-footer__container container">
+        <!-- Footer Main -->
+        <div class="site-footer__main">
+          <!-- Brand -->
+          <a href="#home" class="site-footer__brand">
+            <span>Khaled</span><span class="site-footer__brand-dot">.</span>
+          </a>
+
+          <p class="site-footer__role" data-i18n="footer.role">Full-Stack Web Developer</p>
+        </div>
+
+        <!-- Social Links -->
+        <div class="site-footer__socials">
+          <a
+            href="https://github.com/KMHob-allah"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub Profile"
+          >
+            GitHub
+          </a>
+
+          <a
+            href="https://linkedin.com/in/khaled-mohamed-hob-allah"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn Profile"
+          >
+            LinkedIn
+          </a>
+
+          <a
+            href="mailto:km.hoballah@gmail.com"
+            aria-label="Send an email"
+            data-i18n="footer.email"
+          >
+            Email
+          </a>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="site-footer__bottom">
+          <p>
+            &copy; <span id="current-year"></span> Khaled Mohamed Hob-allah.
+            <span data-i18n="footer.rights">All rights reserved.</span>
+          </p>
+
+          <a href="#home" class="site-footer__back-to-top">
+            <span data-i18n="footer.backToTop">Back to Top</span>
+            <span aria-hidden="true">↑</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
