@@ -1,0 +1,334 @@
+/* ================================
+   Navbar
+================================ */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-sticky);
+  width: 100%;
+  background-color: var(--color-background);
+  border-bottom: 1px solid rgba(156, 163, 175, 0.1);
+}
+
+.navbar {
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+}
+
+/* Brand */
+
+.navbar__brand {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.navbar__brand-name {
+  color: var(--color-text-primary);
+}
+
+.navbar__brand-dot {
+  color: var(--color-secondary);
+}
+
+/* Navigation Links */
+
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+}
+
+.navbar__link {
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: color var(--transition-fast);
+}
+
+.navbar__link:hover {
+  color: var(--color-primary);
+}
+
+/* Navigation Actions */
+
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.navbar__actions button {
+  padding: var(--space-2) var(--space-3);
+  color: var(--color-text-primary);
+  background: transparent;
+  border: 1px solid rgba(156, 163, 175, 0.2);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.navbar__actions button:hover {
+  background-color: var(--color-surface);
+  border-color: var(--color-primary);
+}
+
+/* Active Navigation Link */
+
+.navbar__link.active {
+  color: var(--color-primary);
+  position: relative;
+}
+
+.navbar__link.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-secondary);
+  border-radius: var(--radius-full);
+}
+
+/* Scrolled Navbar */
+
+.site-header {
+  transition:
+    background-color var(--transition-normal),
+    backdrop-filter var(--transition-normal),
+    border-color var(--transition-normal);
+}
+
+.site-header.scrolled {
+  background-color: color-mix(in srgb, var(--color-background) 88%, transparent);
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border-bottom-color: rgba(156, 163, 175, 0.15);
+}
+
+/* Hamburger Menu Button */
+
+.navbar__toggle {
+  display: none;
+  width: 40px;
+  height: 40px;
+  padding: var(--space-2);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  background: transparent;
+  border: 1px solid rgba(156, 163, 175, 0.2);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+
+.navbar__toggle span {
+  width: 18px;
+  height: 2px;
+  background-color: var(--color-text-primary);
+  border-radius: var(--radius-full);
+  transition:
+    transform var(--transition-normal),
+    opacity var(--transition-fast);
+}
+
+/* Hamburger to X Animation */
+
+.navbar__toggle[aria-expanded='true'] span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.navbar__toggle[aria-expanded='true'] span:nth-child(2) {
+  opacity: 0;
+}
+
+.navbar__toggle[aria-expanded='true'] span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+.navbar__toggle:hover {
+  border-color: var(--color-primary);
+}
+
+.navbar__toggle:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+/* Mobile Navigation Menu */
+
+@media (max-width: 1023px) {
+  .navbar {
+    position: relative;
+  }
+
+  .navbar__links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-2);
+
+    padding: var(--space-4);
+    background-color: var(--color-surface);
+    border: 1px solid rgba(156, 163, 175, 0.15);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .navbar__links.is-open {
+    display: flex;
+  }
+
+  .navbar__link {
+    display: block;
+    padding: var(--space-3);
+  }
+
+  .navbar__link.active::after {
+    display: none;
+  }
+}
+
+/* =================================
+   Footer
+================================= */
+
+.site-footer {
+  position: relative;
+  padding-top: var(--space-12);
+  background-color: var(--color-surface);
+  border-top: 1px solid rgba(156, 163, 175, 0.15);
+}
+
+/* Footer Main */
+
+.site-footer__main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.site-footer__brand {
+  width: fit-content;
+  color: var(--color-text-primary);
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.site-footer__brand-dot {
+  color: var(--color-secondary);
+}
+
+.site-footer__role {
+  color: var(--color-text-secondary);
+  font-size: 0.85rem;
+}
+
+/* Social Links */
+
+.site-footer__socials {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  margin-top: var(--space-6);
+}
+
+.site-footer__socials a {
+  color: var(--color-text-secondary);
+  font-size: 0.85rem;
+  transition: color var(--transition-fast);
+}
+
+.site-footer__socials a:hover {
+  color: var(--color-primary);
+}
+
+/* Footer Bottom */
+
+.site-footer__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-top: var(--space-10);
+  padding-block: var(--space-5);
+  border-top: 1px solid rgba(156, 163, 175, 0.12);
+}
+
+.site-footer__bottom p {
+  font-size: 0.8rem;
+}
+
+.site-footer__back-to-top {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-text-secondary);
+  font-size: 0.85rem;
+  transition: color var(--transition-fast);
+}
+
+.site-footer__back-to-top:hover {
+  color: var(--color-primary);
+}
+
+.site-footer__back-to-top span {
+  color: var(--color-secondary);
+  font-size: 1.1rem;
+}
+
+.site-footer a:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+  border-radius: var(--radius-sm);
+}
+
+/* Keyboard Accessibility - Focus Indicators */
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+  border-radius: var(--radius-sm);
+}
+
+/* Scroll Reveal Animations */
+
+[data-reveal].reveal {
+  opacity: 0;
+  translate: 0 30px;
+  transition:
+    opacity 700ms ease,
+    translate 700ms ease;
+}
+
+[data-reveal].reveal.is-visible {
+  opacity: 1;
+  translate: 0 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal].reveal,
+  [data-reveal].reveal.is-visible {
+    opacity: 1;
+    translate: none;
+    transition: none;
+  }
+}
